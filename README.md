@@ -4,6 +4,14 @@
 
 > **免责声明**：本项目与九号（Ninebot）官方无关，不是官方 App，也不修改官方客户端。仅建议用于**本人账号自用**。使用本工具即表示你自行承担账号与合规风险。请勿用于未授权账号或任何破解/篡改官方软件的用途。
 
+## 下载 APK
+
+最新 Debug 安装包：[ninebot-trips-debug.apk](https://github.com/cat-mini/ninebot-trips-app/releases/download/v0.1.0/ninebot-trips-debug.apk)（[Release 页面](https://github.com/cat-mini/ninebot-trips-app/releases/tag/v0.1.0)）
+
+```bash
+adb install -r ninebot-trips-debug.apk
+```
+
 ## 功能
 
 - 手机号 + 密码登录（Passport + 业务加密接口，与公开协议分析一致）

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">九号行程看板</string>
+    <string name="title_activity_main">九号行程看板</string>
+    <string name="package_name">com.ninebot.trips</string>
+    <string name="custom_url_scheme">com.ninebot.trips</string>
+</resources>

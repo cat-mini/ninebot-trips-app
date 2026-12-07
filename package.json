@@ -1,0 +1,28 @@
+{
+  "name": "ninebot-trips-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "sync": "npm run build && npx cap sync android",
+    "open:android": "npx cap open android",
+    "selfcheck": "tsx scripts/selfcheck.ts"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/node-forge": "^1.3.14",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/cli": "^9.1.0",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/preferences": "^9.0.2",
+    "leaflet": "^1.9.4",
+    "node-forge": "^1.4.4"
+  }
+}
